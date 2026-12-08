@@ -1,76 +1,4 @@
 Company,Date,Followers
-Python Software Foundation,2022-01-07,95577
-Python Software Foundation,2022-01-10,95743
-Python Software Foundation,2022-01-14,96062
-Python Software Foundation,2022-01-18,96299
-Python Software Foundation,2022-01-27,96922
-Python Software Foundation,2022-02-01,97280
-Python Software Foundation,2022-02-07,97688
-Python Software Foundation,2022-02-10,97916
-Python Software Foundation,2022-02-12,98014
-Python Software Foundation,2022-02-20,98488
-Python Software Foundation,2022-02-23,98676
-Python Software Foundation,2022-02-26,98808
-Python Software Foundation,2022-02-27,98826
-Python Software Foundation,2022-03-03,99024
-Python Software Foundation,2022-03-07,99168
-Python Software Foundation,2022-03-15,99550
-Python Software Foundation,2022-03-20,99912
-Python Software Foundation,2022-03-29,100356
-Python Software Foundation,2022-03-31,100465
-Python Software Foundation,2022-04-09,100993
-Python Software Foundation,2022-04-11,101084
-Python Software Foundation,2022-04-13,101183
-Python Software Foundation,2022-04-19,101662
-Python Software Foundation,2022-04-25,102122
-Python Software Foundation,2022-04-29,102486
-Python Software Foundation,2022-05-01,102666
-Python Software Foundation,2022-05-12,104333
-Python Software Foundation,2022-05-22,104970
-Python Software Foundation,2022-05-23,105024
-Python Software Foundation,2022-06-01,105698
-Python Software Foundation,2022-06-03,105882
-Python Software Foundation,2022-06-07,106301
-Python Software Foundation,2022-06-08,106301
-Python Software Foundation,2022-06-11,106651
-Python Software Foundation,2022-06-13,106806
-Python Software Foundation,2022-06-15,107008
-Python Software Foundation,2022-06-16,107136
-Python Software Foundation,2022-06-16,107135
-Python Software Foundation,2022-06-20,107394
-Python Software Foundation,2022-06-23,107768
-Python Software Foundation,2022-06-23,107762
-Python Software Foundation,2022-06-24,107973
-Python Software Foundation,2022-06-26,108102
-Python Software Foundation,2022-06-28,108210
-Python Software Foundation,2022-06-30,108310
-Python Software Foundation,2022-07-01,108395
-Python Software Foundation,2022-07-02,108413
-Python Software Foundation,2022-07-04,108504
-Python Software Foundation,2022-07-05,108567
-Python Software Foundation,2022-07-09,108781
-Python Software Foundation,2022-07-12,108900
-Python Software Foundation,2022-07-13,108942
-Python Software Foundation,2022-07-18,109185
-Python Software Foundation,2022-07-18,109167
-Python Software Foundation,2022-07-21,109377
-Python Software Foundation,2022-07-23,109470
-Python Software Foundation,2022-07-25,109581
-Python Software Foundation,2022-08-01,109928
-Python Software Foundation,2022-08-02,109972
-Python Software Foundation,2022-08-08,110263
-Python Software Foundation,2022-08-16,110682
-Python Software Foundation,2022-08-20,110940
-Python Software Foundation,2022-08-25,111179
-Python Software Foundation,2022-08-28,111353
-Python Software Foundation,2022-09-01,111622
-Python Software Foundation,2022-09-07,111886
-Python Software Foundation,2022-09-10,112032
-Python Software Foundation,2022-09-16,112354
-Python Software Foundation,2022-09-22,112682
-Python Software Foundation,2022-09-29,113143
-Python Software Foundation,2022-10-03,113377
-Python Software Foundation,2022-10-09,113763
 Python Software Foundation,2022-10-12,113981
 Python Software Foundation,2022-10-12,113978
 Python Software Foundation,2022-10-16,114234
@@ -263,6 +191,34 @@ Python Software Foundation,2026-07-11,156980
 Python Software Foundation,2026-07-12,156988
 Python Software Foundation,2026-07-13,157048
 Python Software Foundation,2026-07-14,157120
+Python Software Foundation,2026-07-17,157248
+Python Software Foundation,2026-07-21,157394
+Python Software Foundation,2026-07-24,157514
+Python Software Foundation,2026-07-26,157590
+Python Software Foundation,2026-07-29,157754
+Python Software Foundation,2026-08-03,157992
+Python Software Foundation,2026-08-09,158192
+Python Software Foundation,2026-08-11,158192
+Python Software Foundation,2026-08-11,158284
+Python Software Foundation,2026-08-16,158464
+Python Software Foundation,2026-08-16,158477
+Python Software Foundation,2026-08-27,159065
+Python Software Foundation,2026-08-27,159066
+Python Software Foundation,2026-09-03,159313
+Python Software Foundation,2026-09-09,159539
+Python Software Foundation,2026-09-14,159804
+Python Software Foundation,2026-09-14,159805
+Python Software Foundation,2026-09-22,160134
+Python Software Foundation,2026-09-22,160123
+Python Software Foundation,2026-09-30,160332
+Python Software Foundation,2026-09-30,160325
+Python Software Foundation,2026-10-13,160847
+Python Software Foundation,2026-10-21,161166
+Python Software Foundation,2026-10-24,161285
+Python Software Foundation,2026-10-28,161413
+Python Software Foundation,2026-11-22,162122
+Python Software Foundation,2026-11-27,162308
+Python Software Foundation,2026-12-03,162489
 Python Sprints Zürich,2025-11-24,119
 Python Sprints Zürich,2025-12-01,119
 Python posts you might have missed!,2020-10-06,413
@@ -284,6 +240,16 @@ Python posts you might have missed!,2021-05-10,2356
 Python posts you might have missed!,2021-12-05,11726
 Python-online-training,2020-12-27,614
 Python-online-training,2021-01-19,637
+Páirc Tailteann,2026-09-14,220
+Páirc Tailteann,2026-09-22,332
+Páirc Tailteann,2026-09-30,438
+Páirc Tailteann,2026-10-13,527
+Páirc Tailteann,2026-10-21,601
+Páirc Tailteann,2026-10-24,616
+Páirc Tailteann,2026-10-28,626
+Páirc Tailteann,2026-11-22,692
+Páirc Tailteann,2026-11-27,697
+Páirc Tailteann,2026-12-03,699
 Pázmány Péter Katolikus Egyetem,2025-09-16,18652
 Q8,2021-02-19,19495
 Q8,2021-03-06,19609
@@ -379,6 +345,27 @@ QTA Tech,2026-07-10,2056
 QTA Tech,2026-07-11,2057
 QTA Tech,2026-07-12,2057
 QTA Tech,2026-07-14,2060
+QTA Tech,2026-07-17,2065
+QTA Tech,2026-07-21,2070
+QTA Tech,2026-07-24,2078
+QTA Tech,2026-07-26,2079
+QTA Tech,2026-07-29,2082
+QTA Tech,2026-08-09,2101
+QTA Tech,2026-08-11,2101
+QTA Tech,2026-08-16,2119
+QTA Tech,2026-08-27,2132
+QTA Tech,2026-09-03,2144
+QTA Tech,2026-09-09,2151
+QTA Tech,2026-09-14,2150
+QTA Tech,2026-09-22,2156
+QTA Tech,2026-09-30,2165
+QTA Tech,2026-10-13,2188
+QTA Tech,2026-10-21,2276
+QTA Tech,2026-10-24,2277
+QTA Tech,2026-10-28,2282
+QTA Tech,2026-11-22,2311
+QTA Tech,2026-11-27,2322
+QTA Tech,2026-12-03,2334
 QUEST Center for Responsible Research,2026-05-31,2117
 QUEST Center for Responsible Research,2026-07-10,2254
 QUEST Center for Responsible Research,2026-07-12,2255
@@ -594,6 +581,27 @@ Qatar Computing Research Institute,2026-07-10,25858
 Qatar Computing Research Institute,2026-07-11,25862
 Qatar Computing Research Institute,2026-07-12,25886
 Qatar Computing Research Institute,2026-07-14,25929
+Qatar Computing Research Institute,2026-07-17,25961
+Qatar Computing Research Institute,2026-07-21,26020
+Qatar Computing Research Institute,2026-07-24,26068
+Qatar Computing Research Institute,2026-07-26,26093
+Qatar Computing Research Institute,2026-07-29,26133
+Qatar Computing Research Institute,2026-08-09,26264
+Qatar Computing Research Institute,2026-08-11,26264
+Qatar Computing Research Institute,2026-08-16,26324
+Qatar Computing Research Institute,2026-08-27,26476
+Qatar Computing Research Institute,2026-09-03,26533
+Qatar Computing Research Institute,2026-09-09,26572
+Qatar Computing Research Institute,2026-09-14,26640
+Qatar Computing Research Institute,2026-09-22,26749
+Qatar Computing Research Institute,2026-09-30,26843
+Qatar Computing Research Institute,2026-10-13,27016
+Qatar Computing Research Institute,2026-10-21,27119
+Qatar Computing Research Institute,2026-10-24,27148
+Qatar Computing Research Institute,2026-10-28,27189
+Qatar Computing Research Institute,2026-11-22,27542
+Qatar Computing Research Institute,2026-11-27,27697
+Qatar Computing Research Institute,2026-12-03,27813
 Qatar Foundation,2023-06-27,533792
 Qatar Foundation,2023-07-06,535284
 Qatar Foundation,2023-07-23,538176
@@ -694,6 +702,27 @@ Qatar Foundation,2026-07-10,721968
 Qatar Foundation,2026-07-11,722021
 Qatar Foundation,2026-07-12,722140
 Qatar Foundation,2026-07-14,722811
+Qatar Foundation,2026-07-17,723115
+Qatar Foundation,2026-07-21,723451
+Qatar Foundation,2026-07-24,723830
+Qatar Foundation,2026-07-26,724056
+Qatar Foundation,2026-07-29,724478
+Qatar Foundation,2026-08-09,725463
+Qatar Foundation,2026-08-11,725463
+Qatar Foundation,2026-08-16,726082
+Qatar Foundation,2026-08-27,727435
+Qatar Foundation,2026-09-03,727951
+Qatar Foundation,2026-09-09,728464
+Qatar Foundation,2026-09-14,728954
+Qatar Foundation,2026-09-22,729835
+Qatar Foundation,2026-09-30,730808
+Qatar Foundation,2026-10-13,732342
+Qatar Foundation,2026-10-21,732985
+Qatar Foundation,2026-10-24,733184
+Qatar Foundation,2026-10-28,733629
+Qatar Foundation,2026-11-22,736203
+Qatar Foundation,2026-11-27,736674
+Qatar Foundation,2026-12-03,737531
 Qgiv,2024-05-04,4225
 Qgiv,2024-06-28,4288
 Qgiv,2024-08-06,4351
@@ -1093,6 +1122,27 @@ Qualtrics,2026-06-30,330654
 Qualtrics,2026-07-11,331106
 Qualtrics,2026-07-12,331131
 Qualtrics,2026-07-14,331254
+Qualtrics,2026-07-17,331477
+Qualtrics,2026-07-21,331595
+Qualtrics,2026-07-24,331784
+Qualtrics,2026-07-26,331841
+Qualtrics,2026-07-29,331993
+Qualtrics,2026-08-09,332391
+Qualtrics,2026-08-11,332391
+Qualtrics,2026-08-16,332748
+Qualtrics,2026-08-27,333639
+Qualtrics,2026-09-03,334006
+Qualtrics,2026-09-09,334466
+Qualtrics,2026-09-14,334972
+Qualtrics,2026-09-22,340915
+Qualtrics,2026-09-30,339017
+Qualtrics,2026-10-13,336884
+Qualtrics,2026-10-21,337380
+Qualtrics,2026-10-24,337340
+Qualtrics,2026-10-28,337582
+Qualtrics,2026-11-22,339069
+Qualtrics,2026-11-27,339324
+Qualtrics,2026-12-03,339724
 Qualys,2023-01-21,135366
 Qualys,2023-02-10,136984
 Qualys,2023-02-25,138842
@@ -1420,6 +1470,27 @@ Quansight,2026-07-10,6091
 Quansight,2026-07-11,6096
 Quansight,2026-07-12,6104
 Quansight,2026-07-14,6133
+Quansight,2026-07-17,6151
+Quansight,2026-07-21,6164
+Quansight,2026-07-24,6168
+Quansight,2026-07-26,6175
+Quansight,2026-07-29,6176
+Quansight,2026-08-09,6215
+Quansight,2026-08-11,6215
+Quansight,2026-08-16,6255
+Quansight,2026-08-27,6287
+Quansight,2026-09-03,6288
+Quansight,2026-09-09,6308
+Quansight,2026-09-14,6314
+Quansight,2026-09-22,6333
+Quansight,2026-09-30,6334
+Quansight,2026-10-13,6359
+Quansight,2026-10-21,6379
+Quansight,2026-10-24,6388
+Quansight,2026-10-28,6399
+Quansight,2026-11-22,6438
+Quansight,2026-11-27,6445
+Quansight,2026-12-03,6455
 Quansight Initiate,2021-03-30,86
 Quansight Initiate,2021-04-06,86
 Quansight Initiate,2021-04-10,86
@@ -1663,6 +1734,27 @@ Quansight Initiate,2026-07-10,162
 Quansight Initiate,2026-07-11,162
 Quansight Initiate,2026-07-12,163
 Quansight Initiate,2026-07-14,163
+Quansight Initiate,2026-07-17,163
+Quansight Initiate,2026-07-21,163
+Quansight Initiate,2026-07-24,163
+Quansight Initiate,2026-07-26,164
+Quansight Initiate,2026-07-29,164
+Quansight Initiate,2026-08-09,163
+Quansight Initiate,2026-08-11,163
+Quansight Initiate,2026-08-16,163
+Quansight Initiate,2026-08-27,163
+Quansight Initiate,2026-09-03,163
+Quansight Initiate,2026-09-09,163
+Quansight Initiate,2026-09-14,163
+Quansight Initiate,2026-09-22,163
+Quansight Initiate,2026-09-30,162
+Quansight Initiate,2026-10-13,161
+Quansight Initiate,2026-10-21,161
+Quansight Initiate,2026-10-24,162
+Quansight Initiate,2026-10-28,162
+Quansight Initiate,2026-11-22,162
+Quansight Initiate,2026-11-27,162
+Quansight Initiate,2026-12-03,162
 Quant in Business Society,2026-05-31,67
 Quant in Business Society,2026-07-10,67
 Quant in Business Society,2026-07-12,67
@@ -1779,6 +1871,27 @@ QuantEcon,2026-07-10,685
 QuantEcon,2026-07-11,685
 QuantEcon,2026-07-12,685
 QuantEcon,2026-07-14,685
+QuantEcon,2026-07-17,687
+QuantEcon,2026-07-21,688
+QuantEcon,2026-07-24,689
+QuantEcon,2026-07-26,689
+QuantEcon,2026-07-29,689
+QuantEcon,2026-08-09,688
+QuantEcon,2026-08-11,688
+QuantEcon,2026-08-16,689
+QuantEcon,2026-08-27,719
+QuantEcon,2026-09-03,725
+QuantEcon,2026-09-09,725
+QuantEcon,2026-09-14,728
+QuantEcon,2026-09-22,733
+QuantEcon,2026-09-30,734
+QuantEcon,2026-10-13,739
+QuantEcon,2026-10-21,740
+QuantEcon,2026-10-24,740
+QuantEcon,2026-10-28,742
+QuantEcon,2026-11-22,746
+QuantEcon,2026-11-27,746
+QuantEcon,2026-12-03,748
 QuantStack,2020-10-19,437
 QuantStack,2020-10-25,439
 QuantStack,2020-10-28,439
@@ -2056,6 +2169,27 @@ QuantStack,2026-07-10,2781
 QuantStack,2026-07-11,2781
 QuantStack,2026-07-12,2781
 QuantStack,2026-07-14,2789
+QuantStack,2026-07-17,2789
+QuantStack,2026-07-21,2792
+QuantStack,2026-07-24,2794
+QuantStack,2026-07-26,2796
+QuantStack,2026-07-29,2798
+QuantStack,2026-08-09,2801
+QuantStack,2026-08-11,2801
+QuantStack,2026-08-16,2808
+QuantStack,2026-08-27,2841
+QuantStack,2026-09-03,2847
+QuantStack,2026-09-09,2866
+QuantStack,2026-09-14,2872
+QuantStack,2026-09-22,2878
+QuantStack,2026-09-30,2884
+QuantStack,2026-10-13,2895
+QuantStack,2026-10-21,2902
+QuantStack,2026-10-24,2902
+QuantStack,2026-10-28,2911
+QuantStack,2026-11-22,2941
+QuantStack,2026-11-27,2960
+QuantStack,2026-12-03,2971
 Quantiful,2020-10-16,737
 Quantiful,2020-10-20,758
 Quantiful,2020-10-22,767
@@ -2360,6 +2494,27 @@ QuantumBlack a McKinsey company,2022-04-25,48154
 "QuantumBlack, AI by McKinsey",2025-10-17,227814
 "QuantumBlack, AI by McKinsey",2025-10-26,229226
 "QuantumBlack, AI by McKinsey",2026-04-07,240297
+"QuantumBlack, AI by McKinsey",2026-07-17,248814
+"QuantumBlack, AI by McKinsey",2026-07-21,250551
+"QuantumBlack, AI by McKinsey",2026-07-24,251321
+"QuantumBlack, AI by McKinsey",2026-07-26,251680
+"QuantumBlack, AI by McKinsey",2026-07-29,252219
+"QuantumBlack, AI by McKinsey",2026-08-09,254297
+"QuantumBlack, AI by McKinsey",2026-08-11,254297
+"QuantumBlack, AI by McKinsey",2026-08-16,254966
+"QuantumBlack, AI by McKinsey",2026-08-27,255991
+"QuantumBlack, AI by McKinsey",2026-09-03,256591
+"QuantumBlack, AI by McKinsey",2026-09-09,257349
+"QuantumBlack, AI by McKinsey",2026-09-14,257952
+"QuantumBlack, AI by McKinsey",2026-09-22,258968
+"QuantumBlack, AI by McKinsey",2026-09-30,259896
+"QuantumBlack, AI by McKinsey",2026-10-13,262227
+"QuantumBlack, AI by McKinsey",2026-10-21,263322
+"QuantumBlack, AI by McKinsey",2026-10-24,263670
+"QuantumBlack, AI by McKinsey",2026-10-28,264202
+"QuantumBlack, AI by McKinsey",2026-11-22,268045
+"QuantumBlack, AI by McKinsey",2026-11-27,268662
+"QuantumBlack, AI by McKinsey",2026-12-03,269421
 Queen Mary EE/CS Society,2026-04-08,54
 Queen Mary EE/CS Society,2026-05-01,54
 Queen Mary Electronic Engineering & Computer Science Society,2021-03-28,37
@@ -2520,6 +2675,23 @@ Queen Mary Electronic Engineering & Computer Science Society,2026-06-17,54
 Queen Mary Electronic Engineering & Computer Science Society,2026-06-30,54
 Queen Mary Electronic Engineering & Computer Science Society,2026-07-10,54
 Queen Mary Electronic Engineering & Computer Science Society,2026-07-13,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-07-21,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-07-29,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-08-03,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-08-09,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-08-11,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-08-16,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-08-27,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-09-03,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-09-14,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-09-22,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-09-30,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-10-13,54
+Queen Mary Electronic Engineering & Computer Science Society,2026-10-21,55
+Queen Mary Electronic Engineering & Computer Science Society,2026-10-24,56
+Queen Mary Electronic Engineering & Computer Science Society,2026-10-28,56
+Queen Mary Electronic Engineering & Computer Science Society,2026-11-27,56
+Queen Mary Electronic Engineering & Computer Science Society,2026-12-03,56
 Queens College,2025-01-09,120007
 Queens College,2025-01-19,120210
 Queens College,2025-01-27,120339
@@ -2940,6 +3112,27 @@ Quovantis Technologies,2026-07-10,14971
 Quovantis Technologies,2026-07-11,14971
 Quovantis Technologies,2026-07-12,14971
 Quovantis Technologies,2026-07-14,14971
+Quovantis Technologies,2026-07-17,14973
+Quovantis Technologies,2026-07-21,14971
+Quovantis Technologies,2026-07-24,14974
+Quovantis Technologies,2026-07-26,14976
+Quovantis Technologies,2026-07-29,14976
+Quovantis Technologies,2026-08-09,14971
+Quovantis Technologies,2026-08-11,14971
+Quovantis Technologies,2026-08-16,14965
+Quovantis Technologies,2026-08-27,14978
+Quovantis Technologies,2026-09-03,14977
+Quovantis Technologies,2026-09-09,14980
+Quovantis Technologies,2026-09-14,14975
+Quovantis Technologies,2026-09-22,14983
+Quovantis Technologies,2026-09-30,14987
+Quovantis Technologies,2026-10-13,14999
+Quovantis Technologies,2026-10-21,14998
+Quovantis Technologies,2026-10-24,14997
+Quovantis Technologies,2026-10-28,14998
+Quovantis Technologies,2026-11-22,15011
+Quovantis Technologies,2026-11-27,15012
+Quovantis Technologies,2026-12-03,15016
 R Community Mali,2025-07-27,80
 R Community Mali,2025-08-11,81
 R Community Mali,2025-08-15,81
@@ -2968,6 +3161,27 @@ R Community Mali,2026-07-10,132
 R Community Mali,2026-07-11,132
 R Community Mali,2026-07-12,132
 R Community Mali,2026-07-14,132
+R Community Mali,2026-07-17,132
+R Community Mali,2026-07-21,132
+R Community Mali,2026-07-24,132
+R Community Mali,2026-07-26,132
+R Community Mali,2026-07-29,131
+R Community Mali,2026-08-09,131
+R Community Mali,2026-08-11,131
+R Community Mali,2026-08-16,131
+R Community Mali,2026-08-27,131
+R Community Mali,2026-09-03,131
+R Community Mali,2026-09-09,132
+R Community Mali,2026-09-14,132
+R Community Mali,2026-09-22,132
+R Community Mali,2026-09-30,131
+R Community Mali,2026-10-13,131
+R Community Mali,2026-10-21,131
+R Community Mali,2026-10-24,131
+R Community Mali,2026-10-28,131
+R Community Mali,2026-11-22,132
+R Community Mali,2026-11-27,132
+R Community Mali,2026-12-03,132
 R Consortium,2020-10-10,45
 R Consortium,2020-10-13,45
 R Consortium,2020-10-18,45
@@ -3238,9 +3452,37 @@ R Consortium,2026-06-30,11196
 R Consortium,2026-07-10,11271
 R Consortium,2026-07-11,11271
 R Consortium,2026-07-12,11281
-R Consortium,2026-07-13,11276
 R Consortium,2026-07-13,11278
+R Consortium,2026-07-13,11276
 R Consortium,2026-07-14,11282
+R Consortium,2026-07-17,11296
+R Consortium,2026-07-21,11325
+R Consortium,2026-07-24,11344
+R Consortium,2026-07-26,11348
+R Consortium,2026-07-29,11363
+R Consortium,2026-07-29,11362
+R Consortium,2026-08-03,11389
+R Consortium,2026-08-09,11507
+R Consortium,2026-08-11,11507
+R Consortium,2026-08-11,11549
+R Consortium,2026-08-16,11575
+R Consortium,2026-08-16,11576
+R Consortium,2026-08-27,11636
+R Consortium,2026-09-03,11697
+R Consortium,2026-09-09,11718
+R Consortium,2026-09-14,11733
+R Consortium,2026-09-22,11760
+R Consortium,2026-09-30,11793
+R Consortium,2026-09-30,11792
+R Consortium,2026-10-13,11856
+R Consortium,2026-10-21,11898
+R Consortium,2026-10-21,11897
+R Consortium,2026-10-24,11908
+R Consortium,2026-10-28,11930
+R Consortium,2026-10-28,11931
+R Consortium,2026-11-22,12078
+R Consortium,2026-11-27,12098
+R Consortium,2026-12-03,12107
 R For All,2024-07-17,625
 R For All,2024-07-20,628
 R For All,2024-07-23,632
@@ -3320,6 +3562,27 @@ R LADIES LA PAZ,2026-07-10,256
 R LADIES LA PAZ,2026-07-11,256
 R LADIES LA PAZ,2026-07-12,256
 R LADIES LA PAZ,2026-07-14,256
+R LADIES LA PAZ,2026-07-17,256
+R LADIES LA PAZ,2026-07-21,256
+R LADIES LA PAZ,2026-07-24,256
+R LADIES LA PAZ,2026-07-26,256
+R LADIES LA PAZ,2026-07-29,256
+R LADIES LA PAZ,2026-08-09,256
+R LADIES LA PAZ,2026-08-11,256
+R LADIES LA PAZ,2026-08-16,256
+R LADIES LA PAZ,2026-08-27,256
+R LADIES LA PAZ,2026-09-03,256
+R LADIES LA PAZ,2026-09-09,256
+R LADIES LA PAZ,2026-09-14,256
+R LADIES LA PAZ,2026-09-22,256
+R LADIES LA PAZ,2026-09-30,257
+R LADIES LA PAZ,2026-10-13,257
+R LADIES LA PAZ,2026-10-21,258
+R LADIES LA PAZ,2026-10-24,258
+R LADIES LA PAZ,2026-10-28,258
+R LADIES LA PAZ,2026-11-22,258
+R LADIES LA PAZ,2026-11-27,258
+R LADIES LA PAZ,2026-12-03,258
 R Ladies Curitiba,2024-08-02,88
 R Ladies Curitiba,2024-08-06,88
 R Ladies Curitiba,2024-08-09,88
@@ -3387,6 +3650,27 @@ R Ladies Curitiba,2026-07-10,94
 R Ladies Curitiba,2026-07-11,94
 R Ladies Curitiba,2026-07-12,94
 R Ladies Curitiba,2026-07-14,94
+R Ladies Curitiba,2026-07-17,94
+R Ladies Curitiba,2026-07-21,94
+R Ladies Curitiba,2026-07-24,94
+R Ladies Curitiba,2026-07-26,94
+R Ladies Curitiba,2026-07-29,94
+R Ladies Curitiba,2026-08-09,94
+R Ladies Curitiba,2026-08-11,94
+R Ladies Curitiba,2026-08-16,95
+R Ladies Curitiba,2026-08-27,95
+R Ladies Curitiba,2026-09-03,95
+R Ladies Curitiba,2026-09-09,95
+R Ladies Curitiba,2026-09-14,95
+R Ladies Curitiba,2026-09-22,95
+R Ladies Curitiba,2026-09-30,95
+R Ladies Curitiba,2026-10-13,95
+R Ladies Curitiba,2026-10-21,95
+R Ladies Curitiba,2026-10-24,95
+R Ladies Curitiba,2026-10-28,95
+R Ladies Curitiba,2026-11-22,95
+R Ladies Curitiba,2026-11-27,95
+R Ladies Curitiba,2026-12-03,95
 R Ladies NiterÃ³i,2026-04-24,50
 R Ladies NiterÃ³i,2026-04-29,50
 R Ladies NiterÃ³i,2026-06-17,50
@@ -3454,6 +3738,27 @@ R Ladies Niterói,2026-07-10,51
 R Ladies Niterói,2026-07-11,51
 R Ladies Niterói,2026-07-12,51
 R Ladies Niterói,2026-07-14,51
+R Ladies Niterói,2026-07-17,51
+R Ladies Niterói,2026-07-21,51
+R Ladies Niterói,2026-07-24,51
+R Ladies Niterói,2026-07-26,51
+R Ladies Niterói,2026-07-29,51
+R Ladies Niterói,2026-08-09,52
+R Ladies Niterói,2026-08-11,52
+R Ladies Niterói,2026-08-16,52
+R Ladies Niterói,2026-08-27,52
+R Ladies Niterói,2026-09-03,52
+R Ladies Niterói,2026-09-09,52
+R Ladies Niterói,2026-09-14,52
+R Ladies Niterói,2026-09-22,56
+R Ladies Niterói,2026-09-30,58
+R Ladies Niterói,2026-10-13,58
+R Ladies Niterói,2026-10-21,58
+R Ladies Niterói,2026-10-24,58
+R Ladies Niterói,2026-10-28,58
+R Ladies Niterói,2026-11-22,59
+R Ladies Niterói,2026-11-27,59
+R Ladies Niterói,2026-12-03,59
 R Nepal,2021-07-14,31
 R Programming,2025-11-16,256
 R Programming,2025-12-12,263
@@ -3518,3 +3823,64 @@ R USER GROUP LAGOS,2026-07-10,14
 R USER GROUP LAGOS,2026-07-11,14
 R USER GROUP LAGOS,2026-07-12,14
 R USER GROUP LAGOS,2026-07-14,14
+R USER GROUP LAGOS,2026-07-17,14
+R USER GROUP LAGOS,2026-07-21,14
+R USER GROUP LAGOS,2026-07-24,14
+R USER GROUP LAGOS,2026-07-26,14
+R USER GROUP LAGOS,2026-07-29,14
+R USER GROUP LAGOS,2026-08-09,14
+R USER GROUP LAGOS,2026-08-11,14
+R USER GROUP LAGOS,2026-08-16,14
+R USER GROUP LAGOS,2026-08-27,14
+R USER GROUP LAGOS,2026-09-03,14
+R USER GROUP LAGOS,2026-09-09,14
+R USER GROUP LAGOS,2026-09-14,14
+R USER GROUP LAGOS,2026-09-22,14
+R USER GROUP LAGOS,2026-09-30,14
+R USER GROUP LAGOS,2026-10-13,14
+R USER GROUP LAGOS,2026-10-21,14
+R USER GROUP LAGOS,2026-10-24,14
+R USER GROUP LAGOS,2026-10-28,14
+R USER GROUP LAGOS,2026-11-22,14
+R USER GROUP LAGOS,2026-11-27,14
+R USER GROUP LAGOS,2026-12-03,14
+R User Community,2021-02-19,804
+R User Community,2021-03-06,814
+R User Community,2021-03-26,818
+R User Community,2022-02-20,1268
+R User Community,2022-02-27,1342
+R User Community,2022-03-03,1462
+R User Community,2022-03-07,1535
+R User Community,2022-03-20,1786
+R User Community,2022-03-29,2011
+R User Community,2022-03-31,2063
+R User Community,2022-04-09,2408
+R User Community,2022-04-11,2461
+R User Community,2022-04-13,2513
+R User Community,2022-04-25,3027
+R User Community,2022-04-29,3196
+R User Community,2022-05-22,4072
+R User Community,2022-05-23,4108
+R User Community,2022-05-25,4181
+R User Community,2022-05-27,4228
+R User Community,2022-06-01,4335
+R User Community,2022-06-11,4774
+R User Community,2022-06-13,4839
+R User Community,2022-06-20,5088
+R User Community,2022-06-24,5281
+R User Community,2022-06-26,5331
+R User Community,2022-06-30,5486
+R User Community,2022-07-01,5528
+R User Community,2022-07-02,5546
+R User Community,2022-07-04,5628
+R User Community,2022-07-05,5672
+R User Community,2022-07-09,5816
+R User Community,2022-07-12,5950
+R User Community,2022-07-18,6148
+R User Community,2022-07-21,6260
+R User Community,2022-07-23,6389
+R User Community,2022-07-25,6479
+R User Community,2022-08-01,6890
+R User Community,2022-08-08,7187
+R User Community,2022-08-16,7793
+R User Community,2022-08-20,8101

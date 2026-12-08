@@ -1,44 +1,4 @@
 Company,Date,Followers
-R User Community,2021-02-19,804
-R User Community,2021-03-06,814
-R User Community,2021-03-26,818
-R User Community,2022-02-20,1268
-R User Community,2022-02-27,1342
-R User Community,2022-03-03,1462
-R User Community,2022-03-07,1535
-R User Community,2022-03-20,1786
-R User Community,2022-03-29,2011
-R User Community,2022-03-31,2063
-R User Community,2022-04-09,2408
-R User Community,2022-04-11,2461
-R User Community,2022-04-13,2513
-R User Community,2022-04-25,3027
-R User Community,2022-04-29,3196
-R User Community,2022-05-22,4072
-R User Community,2022-05-23,4108
-R User Community,2022-05-25,4181
-R User Community,2022-05-27,4228
-R User Community,2022-06-01,4335
-R User Community,2022-06-11,4774
-R User Community,2022-06-13,4839
-R User Community,2022-06-20,5088
-R User Community,2022-06-24,5281
-R User Community,2022-06-26,5331
-R User Community,2022-06-30,5486
-R User Community,2022-07-01,5528
-R User Community,2022-07-02,5546
-R User Community,2022-07-04,5628
-R User Community,2022-07-05,5672
-R User Community,2022-07-09,5816
-R User Community,2022-07-12,5950
-R User Community,2022-07-18,6148
-R User Community,2022-07-21,6260
-R User Community,2022-07-23,6389
-R User Community,2022-07-25,6479
-R User Community,2022-08-01,6890
-R User Community,2022-08-08,7187
-R User Community,2022-08-16,7793
-R User Community,2022-08-20,8101
 R User Community,2022-08-25,8254
 R User Community,2022-08-28,8318
 R User Community,2022-09-01,8487
@@ -228,9 +188,39 @@ R User Community,2026-06-30,23107
 R User Community,2026-07-10,23180
 R User Community,2026-07-11,23184
 R User Community,2026-07-12,23194
-R User Community,2026-07-13,23204
 R User Community,2026-07-13,23199
+R User Community,2026-07-13,23204
 R User Community,2026-07-14,23208
+R User Community,2026-07-17,23254
+R User Community,2026-07-21,23282
+R User Community,2026-07-24,23321
+R User Community,2026-07-26,23338
+R User Community,2026-07-29,23462
+R User Community,2026-07-29,23461
+R User Community,2026-08-03,23545
+R User Community,2026-08-09,23654
+R User Community,2026-08-09,23653
+R User Community,2026-08-11,23654
+R User Community,2026-08-11,23701
+R User Community,2026-08-16,23764
+R User Community,2026-08-16,23765
+R User Community,2026-08-27,23917
+R User Community,2026-08-27,23918
+R User Community,2026-09-03,23982
+R User Community,2026-09-09,24048
+R User Community,2026-09-14,24064
+R User Community,2026-09-22,24115
+R User Community,2026-09-30,24169
+R User Community,2026-09-30,24166
+R User Community,2026-10-13,24367
+R User Community,2026-10-21,24491
+R User Community,2026-10-21,24490
+R User Community,2026-10-24,24540
+R User Community,2026-10-28,24589
+R User Community,2026-10-28,24590
+R User Community,2026-11-22,24767
+R User Community,2026-11-27,24815
+R User Community,2026-12-03,24858
 R User Community Africa,2024-04-09,3
 R User Community Africa,2024-04-17,3
 R User Community Africa,2024-04-19,3
@@ -327,6 +317,30 @@ R User Community Africa,2026-07-11,914
 R User Community Africa,2026-07-12,915
 R User Community Africa,2026-07-13,914
 R User Community Africa,2026-07-14,917
+R User Community Africa,2026-07-17,922
+R User Community Africa,2026-07-21,929
+R User Community Africa,2026-07-24,937
+R User Community Africa,2026-07-26,938
+R User Community Africa,2026-07-29,945
+R User Community Africa,2026-08-03,974
+R User Community Africa,2026-08-09,987
+R User Community Africa,2026-08-11,987
+R User Community Africa,2026-08-11,990
+R User Community Africa,2026-08-16,998
+R User Community Africa,2026-08-16,999
+R User Community Africa,2026-08-27,1040
+R User Community Africa,2026-09-03,1045
+R User Community Africa,2026-09-09,1051
+R User Community Africa,2026-09-14,1063
+R User Community Africa,2026-09-22,1066
+R User Community Africa,2026-09-30,1068
+R User Community Africa,2026-10-13,1096
+R User Community Africa,2026-10-21,1103
+R User Community Africa,2026-10-24,1104
+R User Community Africa,2026-10-28,1107
+R User Community Africa,2026-11-22,1124
+R User Community Africa,2026-11-27,1132
+R User Community Africa,2026-12-03,1136
 R User Community EMEA,2024-04-09,197
 R User Community EMEA,2024-04-17,235
 R User Community EMEA,2024-04-19,236
@@ -433,6 +447,39 @@ R User Community EMEA,2026-07-11,757
 R User Community EMEA,2026-07-12,758
 R User Community EMEA,2026-07-13,758
 R User Community EMEA,2026-07-14,758
+R User Community EMEA,2026-07-17,759
+R User Community EMEA,2026-07-21,758
+R User Community EMEA,2026-07-24,758
+R User Community EMEA,2026-07-26,761
+R User Community EMEA,2026-07-29,761
+R User Community EMEA,2026-08-03,761
+R User Community EMEA,2026-08-09,761
+R User Community EMEA,2026-08-11,761
+R User Community EMEA,2026-08-16,760
+R User Community EMEA,2026-08-27,759
+R User Community EMEA,2026-09-03,760
+R User Community EMEA,2026-09-09,760
+R User Community EMEA,2026-09-14,759
+R User Community EMEA,2026-09-22,760
+R User Community EMEA,2026-09-30,760
+R User Community EMEA,2026-10-13,760
+R User Community EMEA,2026-10-21,759
+R User Community EMEA,2026-10-24,760
+R User Community EMEA,2026-10-28,760
+R User Community EMEA,2026-11-22,765
+R User Community EMEA,2026-11-27,766
+R User Community EMEA,2026-12-03,781
+R User Community Tanzania,2026-07-29,9
+R User Community Tanzania,2026-08-09,9
+R User Community Tanzania,2026-08-11,9
+R User Community Tanzania,2026-08-16,9
+R User Community Tanzania,2026-08-27,9
+R User Community Tanzania,2026-09-03,9
+R User Community Tanzania,2026-09-09,9
+R User Community Tanzania,2026-09-14,9
+R User Community Tanzania,2026-09-22,9
+R User Community Tanzania,2026-09-30,9
+R User Community Tanzania,2026-10-13,9
 R User Group Nepal,2021-07-18,36
 R User Group Nepal,2021-07-22,40
 R User Group Nepal,2021-08-14,55
@@ -646,6 +693,27 @@ R User Group Nepal,2026-07-10,177
 R User Group Nepal,2026-07-11,177
 R User Group Nepal,2026-07-12,177
 R User Group Nepal,2026-07-14,177
+R User Group Nepal,2026-07-17,177
+R User Group Nepal,2026-07-21,176
+R User Group Nepal,2026-07-24,177
+R User Group Nepal,2026-07-26,177
+R User Group Nepal,2026-07-29,177
+R User Group Nepal,2026-08-09,177
+R User Group Nepal,2026-08-11,177
+R User Group Nepal,2026-08-16,178
+R User Group Nepal,2026-08-27,177
+R User Group Nepal,2026-09-03,177
+R User Group Nepal,2026-09-09,176
+R User Group Nepal,2026-09-14,176
+R User Group Nepal,2026-09-22,176
+R User Group Nepal,2026-09-30,176
+R User Group Nepal,2026-10-13,175
+R User Group Nepal,2026-10-21,176
+R User Group Nepal,2026-10-24,176
+R User Group Nepal,2026-10-28,176
+R User Group Nepal,2026-11-22,176
+R User Group Nepal,2026-11-27,176
+R User Group Nepal,2026-12-03,177
 R User Group at the University of St. Gallen,2026-03-17,100
 R User Group at the University of St. Gallen,2026-03-29,100
 R User Group at the University of St. Gallen,2026-04-05,100
@@ -663,6 +731,33 @@ R User Group at the University of St. Gallen,2026-07-10,99
 R User Group at the University of St. Gallen,2026-07-11,99
 R User Group at the University of St. Gallen,2026-07-12,99
 R User Group at the University of St. Gallen,2026-07-14,99
+R User Group at the University of St. Gallen,2026-07-17,99
+R User Group at the University of St. Gallen,2026-07-21,99
+R User Group at the University of St. Gallen,2026-07-24,100
+R User Group at the University of St. Gallen,2026-07-26,100
+R User Group at the University of St. Gallen,2026-07-29,100
+R User Group at the University of St. Gallen,2026-08-09,98
+R User Group at the University of St. Gallen,2026-08-11,98
+R User Group at the University of St. Gallen,2026-08-16,98
+R User Group at the University of St. Gallen,2026-08-27,97
+R User Group at the University of St. Gallen,2026-09-03,97
+R User Group at the University of St. Gallen,2026-09-09,97
+R User Group at the University of St. Gallen,2026-09-14,97
+R User Group at the University of St. Gallen,2026-09-22,98
+R User Group at the University of St. Gallen,2026-09-30,98
+R User Group at the University of St. Gallen,2026-10-13,97
+R User Group at the University of St. Gallen,2026-10-21,97
+R User Group at the University of St. Gallen,2026-10-24,97
+R User Group at the University of St. Gallen,2026-10-28,97
+R User Group at the University of St. Gallen,2026-11-22,98
+R User Group at the University of St. Gallen,2026-11-27,98
+R User Group at the University of St. Gallen,2026-12-03,97
+R Users Community Tanzania,2026-10-21,20
+R Users Community Tanzania,2026-10-24,25
+R Users Community Tanzania,2026-10-28,29
+R Users Community Tanzania,2026-11-22,48
+R Users Community Tanzania,2026-11-27,49
+R Users Community Tanzania,2026-12-03,51
 R Users Group - Ecuador,2020-10-20,116
 R Users Group - Ecuador,2020-10-21,116
 R Users Group - Ecuador,2020-10-23,116
@@ -907,6 +1002,27 @@ R Users Group - Ecuador,2026-06-30,301
 R Users Group - Ecuador,2026-07-11,302
 R Users Group - Ecuador,2026-07-12,302
 R Users Group - Ecuador,2026-07-14,302
+R Users Group - Ecuador,2026-07-17,301
+R Users Group - Ecuador,2026-07-21,301
+R Users Group - Ecuador,2026-07-24,301
+R Users Group - Ecuador,2026-07-26,301
+R Users Group - Ecuador,2026-07-29,301
+R Users Group - Ecuador,2026-08-09,301
+R Users Group - Ecuador,2026-08-11,301
+R Users Group - Ecuador,2026-08-16,301
+R Users Group - Ecuador,2026-08-27,301
+R Users Group - Ecuador,2026-09-03,300
+R Users Group - Ecuador,2026-09-09,300
+R Users Group - Ecuador,2026-09-14,300
+R Users Group - Ecuador,2026-09-22,300
+R Users Group - Ecuador,2026-09-30,300
+R Users Group - Ecuador,2026-10-13,301
+R Users Group - Ecuador,2026-10-21,300
+R Users Group - Ecuador,2026-10-24,300
+R Users Group - Ecuador,2026-10-28,301
+R Users Group - Ecuador,2026-11-22,301
+R Users Group - Ecuador,2026-11-27,301
+R Users Group - Ecuador,2026-12-03,301
 R Users Leeds,2020-10-16,51
 R Users Leeds,2020-10-18,51
 R Users Leeds,2020-10-21,51
@@ -998,6 +1114,29 @@ R Users Malawi,2026-07-11,427
 R Users Malawi,2026-07-12,427
 R Users Malawi,2026-07-13,427
 R Users Malawi,2026-07-14,427
+R Users Malawi,2026-07-17,427
+R Users Malawi,2026-07-21,426
+R Users Malawi,2026-07-24,426
+R Users Malawi,2026-07-26,427
+R Users Malawi,2026-07-29,427
+R Users Malawi,2026-08-03,427
+R Users Malawi,2026-08-09,427
+R Users Malawi,2026-08-11,427
+R Users Malawi,2026-08-11,428
+R Users Malawi,2026-08-16,428
+R Users Malawi,2026-08-27,428
+R Users Malawi,2026-09-03,427
+R Users Malawi,2026-09-09,426
+R Users Malawi,2026-09-14,426
+R Users Malawi,2026-09-22,426
+R Users Malawi,2026-09-30,427
+R Users Malawi,2026-10-13,427
+R Users Malawi,2026-10-21,426
+R Users Malawi,2026-10-24,427
+R Users Malawi,2026-10-28,428
+R Users Malawi,2026-11-22,445
+R Users Malawi,2026-11-27,446
+R Users Malawi,2026-12-03,449
 R community Cameroon,2024-04-09,272
 R community Cameroon,2024-04-17,286
 R community Cameroon,2024-04-28,296
@@ -1076,6 +1215,27 @@ R community Cameroon,2026-07-10,414
 R community Cameroon,2026-07-11,414
 R community Cameroon,2026-07-12,414
 R community Cameroon,2026-07-14,414
+R community Cameroon,2026-07-17,414
+R community Cameroon,2026-07-21,414
+R community Cameroon,2026-07-24,414
+R community Cameroon,2026-07-26,415
+R community Cameroon,2026-07-29,415
+R community Cameroon,2026-08-09,414
+R community Cameroon,2026-08-11,414
+R community Cameroon,2026-08-16,414
+R community Cameroon,2026-08-27,415
+R community Cameroon,2026-09-03,415
+R community Cameroon,2026-09-09,415
+R community Cameroon,2026-09-14,415
+R community Cameroon,2026-09-22,415
+R community Cameroon,2026-09-30,415
+R community Cameroon,2026-10-13,416
+R community Cameroon,2026-10-21,416
+R community Cameroon,2026-10-24,417
+R community Cameroon,2026-10-28,417
+R community Cameroon,2026-11-22,417
+R community Cameroon,2026-11-27,417
+R community Cameroon,2026-12-03,417
 R en Buenos Aires,2025-01-08,261
 R en Buenos Aires,2025-01-18,264
 R en Buenos Aires,2025-01-27,271
@@ -1132,6 +1292,27 @@ R en Buenos Aires,2026-07-10,879
 R en Buenos Aires,2026-07-11,879
 R en Buenos Aires,2026-07-12,879
 R en Buenos Aires,2026-07-14,880
+R en Buenos Aires,2026-07-17,880
+R en Buenos Aires,2026-07-21,880
+R en Buenos Aires,2026-07-24,880
+R en Buenos Aires,2026-07-26,880
+R en Buenos Aires,2026-07-29,880
+R en Buenos Aires,2026-08-09,892
+R en Buenos Aires,2026-08-11,892
+R en Buenos Aires,2026-08-16,896
+R en Buenos Aires,2026-08-27,899
+R en Buenos Aires,2026-09-03,903
+R en Buenos Aires,2026-09-09,909
+R en Buenos Aires,2026-09-14,911
+R en Buenos Aires,2026-09-22,914
+R en Buenos Aires,2026-09-30,931
+R en Buenos Aires,2026-10-13,946
+R en Buenos Aires,2026-10-21,947
+R en Buenos Aires,2026-10-24,950
+R en Buenos Aires,2026-10-28,950
+R en Buenos Aires,2026-11-22,975
+R en Buenos Aires,2026-11-27,978
+R en Buenos Aires,2026-12-03,980
 R for the Rest of Us,2023-01-22,542
 R for the Rest of Us,2024-06-08,2991
 R for the Rest of Us,2024-06-24,3149
@@ -1219,6 +1400,27 @@ R for the Rest of Us,2026-07-11,7468
 R for the Rest of Us,2026-07-12,7469
 R for the Rest of Us,2026-07-13,7469
 R for the Rest of Us,2026-07-14,7475
+R for the Rest of Us,2026-07-17,7483
+R for the Rest of Us,2026-07-21,7497
+R for the Rest of Us,2026-07-24,7510
+R for the Rest of Us,2026-07-26,7512
+R for the Rest of Us,2026-07-29,7524
+R for the Rest of Us,2026-08-09,7534
+R for the Rest of Us,2026-08-11,7534
+R for the Rest of Us,2026-08-16,7536
+R for the Rest of Us,2026-08-27,7575
+R for the Rest of Us,2026-09-03,7620
+R for the Rest of Us,2026-09-09,7644
+R for the Rest of Us,2026-09-14,7660
+R for the Rest of Us,2026-09-22,7682
+R for the Rest of Us,2026-09-30,7697
+R for the Rest of Us,2026-10-13,7773
+R for the Rest of Us,2026-10-21,7813
+R for the Rest of Us,2026-10-24,7828
+R for the Rest of Us,2026-10-28,7843
+R for the Rest of Us,2026-11-22,7993
+R for the Rest of Us,2026-11-27,8020
+R for the Rest of Us,2026-12-03,8051
 R language-online-training,2020-12-27,724
 R language-online-training,2021-01-19,733
 R language-online-training,2021-02-19,757
@@ -1376,6 +1578,27 @@ R useR Group,2026-07-10,38
 R useR Group,2026-07-11,38
 R useR Group,2026-07-12,38
 R useR Group,2026-07-14,38
+R useR Group,2026-07-17,38
+R useR Group,2026-07-21,38
+R useR Group,2026-07-24,38
+R useR Group,2026-07-26,38
+R useR Group,2026-07-29,38
+R useR Group,2026-08-09,38
+R useR Group,2026-08-11,38
+R useR Group,2026-08-16,38
+R useR Group,2026-08-27,38
+R useR Group,2026-09-03,38
+R useR Group,2026-09-09,38
+R useR Group,2026-09-14,38
+R useR Group,2026-09-22,38
+R useR Group,2026-09-30,38
+R useR Group,2026-10-13,38
+R useR Group,2026-10-21,38
+R useR Group,2026-10-24,38
+R useR Group,2026-10-28,40
+R useR Group,2026-11-22,47
+R useR Group,2026-11-27,51
+R useR Group,2026-12-03,56
 R x TH,2024-11-15,6
 R x TH,2024-11-24,6
 R x TH,2024-11-26,7
@@ -1434,6 +1657,27 @@ R x TH,2026-07-10,12
 R x TH,2026-07-11,12
 R x TH,2026-07-12,12
 R x TH,2026-07-14,12
+R x TH,2026-07-17,12
+R x TH,2026-07-21,12
+R x TH,2026-07-24,12
+R x TH,2026-07-26,12
+R x TH,2026-07-29,12
+R x TH,2026-08-09,12
+R x TH,2026-08-11,12
+R x TH,2026-08-16,12
+R x TH,2026-08-27,11
+R x TH,2026-09-03,12
+R x TH,2026-09-09,12
+R x TH,2026-09-14,12
+R x TH,2026-09-22,11
+R x TH,2026-09-30,11
+R x TH,2026-10-13,11
+R x TH,2026-10-21,10
+R x TH,2026-10-24,10
+R x TH,2026-10-28,10
+R x TH,2026-11-22,10
+R x TH,2026-11-27,10
+R x TH,2026-12-03,10
 R!Studio,2020-10-16,239
 R!Studio,2020-10-20,241
 R!Studio,2020-10-28,241
@@ -1520,6 +1764,27 @@ R-Forwards,2026-07-10,193
 R-Forwards,2026-07-11,193
 R-Forwards,2026-07-12,193
 R-Forwards,2026-07-14,193
+R-Forwards,2026-07-17,193
+R-Forwards,2026-07-21,193
+R-Forwards,2026-07-24,193
+R-Forwards,2026-07-26,193
+R-Forwards,2026-07-29,193
+R-Forwards,2026-08-09,193
+R-Forwards,2026-08-11,193
+R-Forwards,2026-08-16,192
+R-Forwards,2026-08-27,194
+R-Forwards,2026-09-03,194
+R-Forwards,2026-09-09,194
+R-Forwards,2026-09-14,194
+R-Forwards,2026-09-22,193
+R-Forwards,2026-09-30,193
+R-Forwards,2026-10-13,192
+R-Forwards,2026-10-21,192
+R-Forwards,2026-10-24,193
+R-Forwards,2026-10-28,193
+R-Forwards,2026-11-22,194
+R-Forwards,2026-11-27,194
+R-Forwards,2026-12-03,195
 R-HTA in LMICs,2024-08-02,1007
 R-HTA in LMICs,2024-08-06,1015
 R-HTA in LMICs,2024-08-09,1018
@@ -1587,6 +1852,27 @@ R-HTA in LMICs,2026-07-10,1637
 R-HTA in LMICs,2026-07-11,1637
 R-HTA in LMICs,2026-07-12,1638
 R-HTA in LMICs,2026-07-14,1637
+R-HTA in LMICs,2026-07-17,1636
+R-HTA in LMICs,2026-07-21,1640
+R-HTA in LMICs,2026-07-24,1639
+R-HTA in LMICs,2026-07-26,1640
+R-HTA in LMICs,2026-07-29,1640
+R-HTA in LMICs,2026-08-09,1641
+R-HTA in LMICs,2026-08-11,1641
+R-HTA in LMICs,2026-08-16,1642
+R-HTA in LMICs,2026-08-27,1645
+R-HTA in LMICs,2026-09-03,1646
+R-HTA in LMICs,2026-09-09,1645
+R-HTA in LMICs,2026-09-14,1645
+R-HTA in LMICs,2026-09-22,1650
+R-HTA in LMICs,2026-09-30,1647
+R-HTA in LMICs,2026-10-13,1649
+R-HTA in LMICs,2026-10-21,1648
+R-HTA in LMICs,2026-10-24,1648
+R-HTA in LMICs,2026-10-28,1648
+R-HTA in LMICs,2026-11-22,1665
+R-HTA in LMICs,2026-11-27,1663
+R-HTA in LMICs,2026-12-03,1666
 R-Ladies,2020-10-05,3114
 R-Ladies,2020-10-10,3136
 R-Ladies,2020-10-13,3151
@@ -1691,6 +1977,27 @@ R-Ladies Amsterdam,2026-07-10,729
 R-Ladies Amsterdam,2026-07-11,729
 R-Ladies Amsterdam,2026-07-12,729
 R-Ladies Amsterdam,2026-07-14,729
+R-Ladies Amsterdam,2026-07-17,729
+R-Ladies Amsterdam,2026-07-21,729
+R-Ladies Amsterdam,2026-07-24,729
+R-Ladies Amsterdam,2026-07-26,730
+R-Ladies Amsterdam,2026-07-29,730
+R-Ladies Amsterdam,2026-08-09,730
+R-Ladies Amsterdam,2026-08-11,730
+R-Ladies Amsterdam,2026-08-16,731
+R-Ladies Amsterdam,2026-08-27,731
+R-Ladies Amsterdam,2026-09-03,729
+R-Ladies Amsterdam,2026-09-09,728
+R-Ladies Amsterdam,2026-09-14,729
+R-Ladies Amsterdam,2026-09-22,727
+R-Ladies Amsterdam,2026-09-30,727
+R-Ladies Amsterdam,2026-10-13,730
+R-Ladies Amsterdam,2026-10-21,730
+R-Ladies Amsterdam,2026-10-24,729
+R-Ladies Amsterdam,2026-10-28,729
+R-Ladies Amsterdam,2026-11-22,732
+R-Ladies Amsterdam,2026-11-27,731
+R-Ladies Amsterdam,2026-12-03,732
 R-Ladies Bari,2020-10-16,136
 R-Ladies Bari,2020-10-21,144
 R-Ladies Bari,2020-10-22,144
@@ -1771,6 +2078,27 @@ R-Ladies Belo Horizonte,2026-07-10,2177
 R-Ladies Belo Horizonte,2026-07-11,2177
 R-Ladies Belo Horizonte,2026-07-12,2177
 R-Ladies Belo Horizonte,2026-07-14,2176
+R-Ladies Belo Horizonte,2026-07-17,2176
+R-Ladies Belo Horizonte,2026-07-21,2177
+R-Ladies Belo Horizonte,2026-07-24,2175
+R-Ladies Belo Horizonte,2026-07-26,2176
+R-Ladies Belo Horizonte,2026-07-29,2176
+R-Ladies Belo Horizonte,2026-08-09,2176
+R-Ladies Belo Horizonte,2026-08-11,2176
+R-Ladies Belo Horizonte,2026-08-16,2173
+R-Ladies Belo Horizonte,2026-08-27,2177
+R-Ladies Belo Horizonte,2026-09-03,2177
+R-Ladies Belo Horizonte,2026-09-09,2179
+R-Ladies Belo Horizonte,2026-09-14,2179
+R-Ladies Belo Horizonte,2026-09-22,2179
+R-Ladies Belo Horizonte,2026-09-30,2179
+R-Ladies Belo Horizonte,2026-10-13,2180
+R-Ladies Belo Horizonte,2026-10-21,2180
+R-Ladies Belo Horizonte,2026-10-24,2179
+R-Ladies Belo Horizonte,2026-10-28,2179
+R-Ladies Belo Horizonte,2026-11-22,2184
+R-Ladies Belo Horizonte,2026-11-27,2183
+R-Ladies Belo Horizonte,2026-12-03,2185
 R-Ladies Cairo,2024-08-02,218
 R-Ladies Cairo,2024-08-06,218
 R-Ladies Cairo,2024-08-09,218
@@ -1838,6 +2166,27 @@ R-Ladies Cairo,2026-07-10,227
 R-Ladies Cairo,2026-07-11,227
 R-Ladies Cairo,2026-07-12,227
 R-Ladies Cairo,2026-07-14,227
+R-Ladies Cairo,2026-07-17,227
+R-Ladies Cairo,2026-07-21,227
+R-Ladies Cairo,2026-07-24,227
+R-Ladies Cairo,2026-07-26,227
+R-Ladies Cairo,2026-07-29,227
+R-Ladies Cairo,2026-08-09,227
+R-Ladies Cairo,2026-08-11,227
+R-Ladies Cairo,2026-08-16,227
+R-Ladies Cairo,2026-08-27,227
+R-Ladies Cairo,2026-09-03,226
+R-Ladies Cairo,2026-09-09,227
+R-Ladies Cairo,2026-09-14,227
+R-Ladies Cairo,2026-09-22,227
+R-Ladies Cairo,2026-09-30,228
+R-Ladies Cairo,2026-10-13,229
+R-Ladies Cairo,2026-10-21,228
+R-Ladies Cairo,2026-10-24,228
+R-Ladies Cairo,2026-10-28,229
+R-Ladies Cairo,2026-11-22,230
+R-Ladies Cairo,2026-11-27,230
+R-Ladies Cairo,2026-12-03,229
 R-Ladies Charlottesville,2024-08-02,16
 R-Ladies Charlottesville,2024-08-06,15
 R-Ladies Charlottesville,2024-08-09,15
@@ -1906,6 +2255,27 @@ R-Ladies Charlottesville,2026-07-10,21
 R-Ladies Charlottesville,2026-07-11,21
 R-Ladies Charlottesville,2026-07-12,21
 R-Ladies Charlottesville,2026-07-14,21
+R-Ladies Charlottesville,2026-07-17,21
+R-Ladies Charlottesville,2026-07-21,21
+R-Ladies Charlottesville,2026-07-24,21
+R-Ladies Charlottesville,2026-07-26,21
+R-Ladies Charlottesville,2026-07-29,21
+R-Ladies Charlottesville,2026-08-09,21
+R-Ladies Charlottesville,2026-08-11,21
+R-Ladies Charlottesville,2026-08-16,21
+R-Ladies Charlottesville,2026-08-27,21
+R-Ladies Charlottesville,2026-09-03,21
+R-Ladies Charlottesville,2026-09-09,21
+R-Ladies Charlottesville,2026-09-14,21
+R-Ladies Charlottesville,2026-09-22,21
+R-Ladies Charlottesville,2026-09-30,21
+R-Ladies Charlottesville,2026-10-13,22
+R-Ladies Charlottesville,2026-10-21,22
+R-Ladies Charlottesville,2026-10-24,22
+R-Ladies Charlottesville,2026-10-28,22
+R-Ladies Charlottesville,2026-11-22,23
+R-Ladies Charlottesville,2026-11-27,23
+R-Ladies Charlottesville,2026-12-03,23
 R-Ladies Cologne,2023-02-25,277
 R-Ladies Cologne,2023-03-13,280
 R-Ladies Cologne,2023-03-29,281
@@ -1995,6 +2365,27 @@ R-Ladies Cologne,2026-07-10,372
 R-Ladies Cologne,2026-07-11,372
 R-Ladies Cologne,2026-07-12,372
 R-Ladies Cologne,2026-07-14,372
+R-Ladies Cologne,2026-07-17,372
+R-Ladies Cologne,2026-07-21,372
+R-Ladies Cologne,2026-07-24,372
+R-Ladies Cologne,2026-07-26,373
+R-Ladies Cologne,2026-07-29,374
+R-Ladies Cologne,2026-08-09,373
+R-Ladies Cologne,2026-08-11,373
+R-Ladies Cologne,2026-08-16,373
+R-Ladies Cologne,2026-08-27,373
+R-Ladies Cologne,2026-09-03,374
+R-Ladies Cologne,2026-09-09,373
+R-Ladies Cologne,2026-09-14,373
+R-Ladies Cologne,2026-09-22,373
+R-Ladies Cologne,2026-09-30,374
+R-Ladies Cologne,2026-10-13,376
+R-Ladies Cologne,2026-10-21,375
+R-Ladies Cologne,2026-10-24,375
+R-Ladies Cologne,2026-10-28,375
+R-Ladies Cologne,2026-11-22,376
+R-Ladies Cologne,2026-11-27,376
+R-Ladies Cologne,2026-12-03,376
 R-Ladies D.C.,2023-12-14,122
 R-Ladies D.C.,2023-12-18,122
 R-Ladies D.C.,2024-01-22,141
@@ -2084,6 +2475,28 @@ R-Ladies D.C.,2026-07-11,178
 R-Ladies D.C.,2026-07-12,178
 R-Ladies D.C.,2026-07-13,178
 R-Ladies D.C.,2026-07-14,178
+R-Ladies D.C.,2026-07-17,178
+R-Ladies D.C.,2026-07-21,179
+R-Ladies D.C.,2026-07-24,179
+R-Ladies D.C.,2026-07-26,179
+R-Ladies D.C.,2026-07-29,179
+R-Ladies D.C.,2026-08-03,179
+R-Ladies D.C.,2026-08-09,179
+R-Ladies D.C.,2026-08-11,179
+R-Ladies D.C.,2026-08-16,180
+R-Ladies D.C.,2026-08-27,182
+R-Ladies D.C.,2026-09-03,182
+R-Ladies D.C.,2026-09-09,182
+R-Ladies D.C.,2026-09-14,182
+R-Ladies D.C.,2026-09-22,182
+R-Ladies D.C.,2026-09-30,183
+R-Ladies D.C.,2026-10-13,185
+R-Ladies D.C.,2026-10-21,185
+R-Ladies D.C.,2026-10-24,185
+R-Ladies D.C.,2026-10-28,185
+R-Ladies D.C.,2026-11-22,187
+R-Ladies D.C.,2026-11-27,187
+R-Ladies D.C.,2026-12-03,188
 R-Ladies Gaborone,2022-02-01,96
 R-Ladies Gaborone,2022-02-07,103
 R-Ladies Gaborone,2022-02-16,126
@@ -2442,6 +2855,27 @@ R-Ladies Goiânia,2026-07-10,221
 R-Ladies Goiânia,2026-07-11,221
 R-Ladies Goiânia,2026-07-12,221
 R-Ladies Goiânia,2026-07-14,221
+R-Ladies Goiânia,2026-07-17,221
+R-Ladies Goiânia,2026-07-21,221
+R-Ladies Goiânia,2026-07-24,221
+R-Ladies Goiânia,2026-07-26,221
+R-Ladies Goiânia,2026-07-29,221
+R-Ladies Goiânia,2026-08-09,220
+R-Ladies Goiânia,2026-08-11,220
+R-Ladies Goiânia,2026-08-16,220
+R-Ladies Goiânia,2026-08-27,220
+R-Ladies Goiânia,2026-09-03,220
+R-Ladies Goiânia,2026-09-09,220
+R-Ladies Goiânia,2026-09-14,220
+R-Ladies Goiânia,2026-09-22,221
+R-Ladies Goiânia,2026-09-30,221
+R-Ladies Goiânia,2026-10-13,223
+R-Ladies Goiânia,2026-10-21,223
+R-Ladies Goiânia,2026-10-24,223
+R-Ladies Goiânia,2026-10-28,223
+R-Ladies Goiânia,2026-11-22,224
+R-Ladies Goiânia,2026-11-27,225
+R-Ladies Goiânia,2026-12-03,224
 R-Ladies Italy,2024-08-02,631
 R-Ladies Italy,2024-08-06,631
 R-Ladies Italy,2024-08-09,632
@@ -2511,6 +2945,27 @@ R-Ladies Italy,2026-07-10,654
 R-Ladies Italy,2026-07-11,654
 R-Ladies Italy,2026-07-12,654
 R-Ladies Italy,2026-07-14,654
+R-Ladies Italy,2026-07-17,654
+R-Ladies Italy,2026-07-21,654
+R-Ladies Italy,2026-07-24,654
+R-Ladies Italy,2026-07-26,654
+R-Ladies Italy,2026-07-29,654
+R-Ladies Italy,2026-08-09,654
+R-Ladies Italy,2026-08-11,654
+R-Ladies Italy,2026-08-16,655
+R-Ladies Italy,2026-08-27,655
+R-Ladies Italy,2026-09-03,655
+R-Ladies Italy,2026-09-09,655
+R-Ladies Italy,2026-09-14,655
+R-Ladies Italy,2026-09-22,655
+R-Ladies Italy,2026-09-30,655
+R-Ladies Italy,2026-10-13,657
+R-Ladies Italy,2026-10-21,658
+R-Ladies Italy,2026-10-24,658
+R-Ladies Italy,2026-10-28,658
+R-Ladies Italy,2026-11-22,661
+R-Ladies Italy,2026-11-27,662
+R-Ladies Italy,2026-12-03,664
 R-Ladies Lancaster,2024-08-02,196
 R-Ladies Lancaster,2024-08-06,196
 R-Ladies Lancaster,2024-08-09,196
@@ -2578,6 +3033,27 @@ R-Ladies Lancaster,2026-07-10,193
 R-Ladies Lancaster,2026-07-11,193
 R-Ladies Lancaster,2026-07-12,193
 R-Ladies Lancaster,2026-07-14,193
+R-Ladies Lancaster,2026-07-17,193
+R-Ladies Lancaster,2026-07-21,193
+R-Ladies Lancaster,2026-07-24,193
+R-Ladies Lancaster,2026-07-26,194
+R-Ladies Lancaster,2026-07-29,194
+R-Ladies Lancaster,2026-08-09,194
+R-Ladies Lancaster,2026-08-11,194
+R-Ladies Lancaster,2026-08-16,194
+R-Ladies Lancaster,2026-08-27,194
+R-Ladies Lancaster,2026-09-03,194
+R-Ladies Lancaster,2026-09-09,193
+R-Ladies Lancaster,2026-09-14,192
+R-Ladies Lancaster,2026-09-22,193
+R-Ladies Lancaster,2026-09-30,193
+R-Ladies Lancaster,2026-10-13,193
+R-Ladies Lancaster,2026-10-21,193
+R-Ladies Lancaster,2026-10-24,193
+R-Ladies Lancaster,2026-10-28,193
+R-Ladies Lancaster,2026-11-22,193
+R-Ladies Lancaster,2026-11-27,193
+R-Ladies Lancaster,2026-12-03,193
 R-Ladies Lima,2024-07-17,1605
 R-Ladies Lima,2024-07-20,1609
 R-Ladies Lima,2024-07-23,1609
@@ -2649,6 +3125,27 @@ R-Ladies Lima,2026-07-10,1623
 R-Ladies Lima,2026-07-11,1623
 R-Ladies Lima,2026-07-12,1623
 R-Ladies Lima,2026-07-14,1624
+R-Ladies Lima,2026-07-17,1624
+R-Ladies Lima,2026-07-21,1623
+R-Ladies Lima,2026-07-24,1624
+R-Ladies Lima,2026-07-26,1624
+R-Ladies Lima,2026-07-29,1624
+R-Ladies Lima,2026-08-09,1620
+R-Ladies Lima,2026-08-11,1620
+R-Ladies Lima,2026-08-16,1622
+R-Ladies Lima,2026-08-27,1622
+R-Ladies Lima,2026-09-03,1622
+R-Ladies Lima,2026-09-09,1622
+R-Ladies Lima,2026-09-14,1622
+R-Ladies Lima,2026-09-22,1620
+R-Ladies Lima,2026-09-30,1618
+R-Ladies Lima,2026-10-13,1621
+R-Ladies Lima,2026-10-21,1622
+R-Ladies Lima,2026-10-24,1622
+R-Ladies Lima,2026-10-28,1622
+R-Ladies Lima,2026-11-22,1624
+R-Ladies Lima,2026-11-27,1623
+R-Ladies Lima,2026-12-03,1624
 R-Ladies Manchester,2024-08-02,82
 R-Ladies Manchester,2024-08-06,82
 R-Ladies Manchester,2024-08-09,88
@@ -2718,6 +3215,27 @@ R-Ladies Manchester,2026-07-10,122
 R-Ladies Manchester,2026-07-11,122
 R-Ladies Manchester,2026-07-12,122
 R-Ladies Manchester,2026-07-14,122
+R-Ladies Manchester,2026-07-17,122
+R-Ladies Manchester,2026-07-21,122
+R-Ladies Manchester,2026-07-24,122
+R-Ladies Manchester,2026-07-26,122
+R-Ladies Manchester,2026-07-29,122
+R-Ladies Manchester,2026-08-09,122
+R-Ladies Manchester,2026-08-11,122
+R-Ladies Manchester,2026-08-16,122
+R-Ladies Manchester,2026-08-27,122
+R-Ladies Manchester,2026-09-03,122
+R-Ladies Manchester,2026-09-09,122
+R-Ladies Manchester,2026-09-14,122
+R-Ladies Manchester,2026-09-22,122
+R-Ladies Manchester,2026-09-30,122
+R-Ladies Manchester,2026-10-13,123
+R-Ladies Manchester,2026-10-21,122
+R-Ladies Manchester,2026-10-24,123
+R-Ladies Manchester,2026-10-28,123
+R-Ladies Manchester,2026-11-22,123
+R-Ladies Manchester,2026-11-27,123
+R-Ladies Manchester,2026-12-03,123
 R-Ladies Melbourne Inc,2024-08-02,227
 R-Ladies Melbourne Inc,2024-08-06,227
 R-Ladies Melbourne Inc,2024-08-09,229
@@ -2787,6 +3305,27 @@ R-Ladies Melbourne Inc,2026-07-10,399
 R-Ladies Melbourne Inc,2026-07-11,399
 R-Ladies Melbourne Inc,2026-07-12,399
 R-Ladies Melbourne Inc,2026-07-14,408
+R-Ladies Melbourne Inc,2026-07-17,414
+R-Ladies Melbourne Inc,2026-07-21,427
+R-Ladies Melbourne Inc,2026-07-24,433
+R-Ladies Melbourne Inc,2026-07-26,435
+R-Ladies Melbourne Inc,2026-07-29,436
+R-Ladies Melbourne Inc,2026-08-09,449
+R-Ladies Melbourne Inc,2026-08-11,449
+R-Ladies Melbourne Inc,2026-08-16,463
+R-Ladies Melbourne Inc,2026-08-27,474
+R-Ladies Melbourne Inc,2026-09-03,478
+R-Ladies Melbourne Inc,2026-09-09,478
+R-Ladies Melbourne Inc,2026-09-14,478
+R-Ladies Melbourne Inc,2026-09-22,483
+R-Ladies Melbourne Inc,2026-09-30,485
+R-Ladies Melbourne Inc,2026-10-13,494
+R-Ladies Melbourne Inc,2026-10-21,495
+R-Ladies Melbourne Inc,2026-10-24,496
+R-Ladies Melbourne Inc,2026-10-28,497
+R-Ladies Melbourne Inc,2026-11-22,504
+R-Ladies Melbourne Inc,2026-11-27,504
+R-Ladies Melbourne Inc,2026-12-03,508
 R-Ladies Miami,2022-03-03,198
 R-Ladies Miami,2022-03-07,197
 R-Ladies Miami,2022-03-15,198
@@ -2972,6 +3511,27 @@ R-Ladies Miami,2026-07-10,197
 R-Ladies Miami,2026-07-11,197
 R-Ladies Miami,2026-07-12,197
 R-Ladies Miami,2026-07-14,197
+R-Ladies Miami,2026-07-17,197
+R-Ladies Miami,2026-07-21,197
+R-Ladies Miami,2026-07-24,197
+R-Ladies Miami,2026-07-26,198
+R-Ladies Miami,2026-07-29,197
+R-Ladies Miami,2026-08-09,196
+R-Ladies Miami,2026-08-11,196
+R-Ladies Miami,2026-08-16,196
+R-Ladies Miami,2026-08-27,196
+R-Ladies Miami,2026-09-03,196
+R-Ladies Miami,2026-09-09,196
+R-Ladies Miami,2026-09-14,196
+R-Ladies Miami,2026-09-22,196
+R-Ladies Miami,2026-09-30,196
+R-Ladies Miami,2026-10-13,197
+R-Ladies Miami,2026-10-21,197
+R-Ladies Miami,2026-10-24,196
+R-Ladies Miami,2026-10-28,196
+R-Ladies Miami,2026-11-22,196
+R-Ladies Miami,2026-11-27,196
+R-Ladies Miami,2026-12-03,197
 R-Ladies Montevideo,2024-08-02,111
 R-Ladies Montevideo,2024-08-06,111
 R-Ladies Montevideo,2024-08-09,111
@@ -3040,6 +3600,27 @@ R-Ladies Montevideo,2026-07-10,133
 R-Ladies Montevideo,2026-07-11,133
 R-Ladies Montevideo,2026-07-12,133
 R-Ladies Montevideo,2026-07-14,133
+R-Ladies Montevideo,2026-07-17,133
+R-Ladies Montevideo,2026-07-21,133
+R-Ladies Montevideo,2026-07-24,133
+R-Ladies Montevideo,2026-07-26,133
+R-Ladies Montevideo,2026-07-29,133
+R-Ladies Montevideo,2026-08-09,133
+R-Ladies Montevideo,2026-08-11,133
+R-Ladies Montevideo,2026-08-16,133
+R-Ladies Montevideo,2026-08-27,133
+R-Ladies Montevideo,2026-09-03,133
+R-Ladies Montevideo,2026-09-09,134
+R-Ladies Montevideo,2026-09-14,134
+R-Ladies Montevideo,2026-09-22,134
+R-Ladies Montevideo,2026-09-30,134
+R-Ladies Montevideo,2026-10-13,135
+R-Ladies Montevideo,2026-10-21,133
+R-Ladies Montevideo,2026-10-24,133
+R-Ladies Montevideo,2026-10-28,134
+R-Ladies Montevideo,2026-11-22,136
+R-Ladies Montevideo,2026-11-27,136
+R-Ladies Montevideo,2026-12-03,136
 R-Ladies Montpellier,2024-08-02,30
 R-Ladies Montpellier,2024-08-06,30
 R-Ladies Montpellier,2024-08-09,30
@@ -3109,6 +3690,27 @@ R-Ladies Montpellier,2026-07-10,38
 R-Ladies Montpellier,2026-07-11,38
 R-Ladies Montpellier,2026-07-12,38
 R-Ladies Montpellier,2026-07-14,38
+R-Ladies Montpellier,2026-07-17,39
+R-Ladies Montpellier,2026-07-21,39
+R-Ladies Montpellier,2026-07-24,39
+R-Ladies Montpellier,2026-07-26,39
+R-Ladies Montpellier,2026-07-29,39
+R-Ladies Montpellier,2026-08-09,39
+R-Ladies Montpellier,2026-08-11,39
+R-Ladies Montpellier,2026-08-16,39
+R-Ladies Montpellier,2026-08-27,39
+R-Ladies Montpellier,2026-09-03,39
+R-Ladies Montpellier,2026-09-09,39
+R-Ladies Montpellier,2026-09-14,39
+R-Ladies Montpellier,2026-09-22,39
+R-Ladies Montpellier,2026-09-30,39
+R-Ladies Montpellier,2026-10-13,40
+R-Ladies Montpellier,2026-10-21,40
+R-Ladies Montpellier,2026-10-24,40
+R-Ladies Montpellier,2026-10-28,40
+R-Ladies Montpellier,2026-11-22,40
+R-Ladies Montpellier,2026-11-27,40
+R-Ladies Montpellier,2026-12-03,40
 R-Ladies NYC,2024-04-09,65
 R-Ladies NYC,2024-04-17,67
 R-Ladies NYC,2024-04-28,76
@@ -3188,6 +3790,27 @@ R-Ladies NYC,2026-07-10,159
 R-Ladies NYC,2026-07-11,159
 R-Ladies NYC,2026-07-12,159
 R-Ladies NYC,2026-07-14,159
+R-Ladies NYC,2026-07-17,159
+R-Ladies NYC,2026-07-21,159
+R-Ladies NYC,2026-07-24,160
+R-Ladies NYC,2026-07-26,161
+R-Ladies NYC,2026-07-29,161
+R-Ladies NYC,2026-08-09,160
+R-Ladies NYC,2026-08-11,160
+R-Ladies NYC,2026-08-16,161
+R-Ladies NYC,2026-08-27,161
+R-Ladies NYC,2026-09-03,161
+R-Ladies NYC,2026-09-09,160
+R-Ladies NYC,2026-09-14,160
+R-Ladies NYC,2026-09-22,160
+R-Ladies NYC,2026-09-30,162
+R-Ladies NYC,2026-10-13,162
+R-Ladies NYC,2026-10-21,161
+R-Ladies NYC,2026-10-24,161
+R-Ladies NYC,2026-10-28,161
+R-Ladies NYC,2026-11-22,161
+R-Ladies NYC,2026-11-27,161
+R-Ladies NYC,2026-12-03,161
 R-Ladies Oslo,2024-08-02,28
 R-Ladies Oslo,2024-08-06,28
 R-Ladies Oslo,2024-08-09,28
@@ -3256,266 +3879,8 @@ R-Ladies Oslo,2026-07-10,37
 R-Ladies Oslo,2026-07-11,37
 R-Ladies Oslo,2026-07-12,37
 R-Ladies Oslo,2026-07-14,37
-R-Ladies Paris,2022-08-01,141
-R-Ladies Paris,2022-08-08,196
-R-Ladies Paris,2022-08-16,241
-R-Ladies Paris,2022-08-20,275
-R-Ladies Paris,2022-08-25,284
-R-Ladies Paris,2022-08-28,289
-R-Ladies Paris,2022-09-01,298
-R-Ladies Paris,2022-09-07,318
-R-Ladies Paris,2022-09-10,355
-R-Ladies Paris,2022-09-16,433
-R-Ladies Paris,2022-09-22,449
-R-Ladies Paris,2022-09-29,479
-R-Ladies Paris,2022-10-03,481
-R-Ladies Paris,2022-10-09,529
-R-Ladies Paris,2022-10-12,556
-R-Ladies Paris,2022-10-16,580
-R-Ladies Paris,2022-10-22,593
-R-Ladies Paris,2022-10-28,629
-R-Ladies Paris,2022-11-03,642
-R-Ladies Paris,2022-11-06,645
-R-Ladies Paris,2022-11-14,666
-R-Ladies Paris,2022-11-20,680
-R-Ladies Paris,2022-11-24,692
-R-Ladies Paris,2022-12-01,717
-R-Ladies Paris,2022-12-08,741
-R-Ladies Paris,2022-12-14,754
-R-Ladies Paris,2022-12-27,773
-R-Ladies Paris,2023-01-01,780
-R-Ladies Paris,2023-01-05,821
-R-Ladies Paris,2023-01-09,827
-R-Ladies Paris,2023-01-22,875
-R-Ladies Paris,2023-01-28,891
-R-Ladies Paris,2023-02-04,910
-R-Ladies Paris,2023-02-10,935
-R-Ladies Paris,2023-02-13,951
-R-Ladies Paris,2023-02-24,975
-R-Ladies Paris,2023-02-25,976
-R-Ladies Paris,2023-03-10,989
-R-Ladies Paris,2023-03-13,990
-R-Ladies Paris,2023-03-14,991
-R-Ladies Paris,2023-03-18,992
-R-Ladies Paris,2023-03-21,1001
-R-Ladies Paris,2023-03-25,1006
-R-Ladies Paris,2023-03-29,1011
-R-Ladies Paris,2023-04-01,1016
-R-Ladies Paris,2023-04-10,1020
-R-Ladies Paris,2023-04-13,1023
-R-Ladies Paris,2023-04-21,1038
-R-Ladies Paris,2023-04-23,1041
-R-Ladies Paris,2023-04-29,1050
-R-Ladies Paris,2023-05-12,1061
-R-Ladies Paris,2023-05-19,1066
-R-Ladies Paris,2023-05-29,1075
-R-Ladies Paris,2023-06-05,1077
-R-Ladies Paris,2023-06-11,1079
-R-Ladies Paris,2023-06-14,1079
-R-Ladies Paris,2023-06-17,1079
-R-Ladies Paris,2023-06-23,1080
-R-Ladies Paris,2023-06-27,1080
-R-Ladies Paris,2023-07-06,1081
-R-Ladies Paris,2023-07-23,1088
-R-Ladies Paris,2023-08-02,1089
-R-Ladies Paris,2023-08-05,1089
-R-Ladies Paris,2023-08-08,1089
-R-Ladies Paris,2023-08-10,1090
-R-Ladies Paris,2023-08-29,1097
-R-Ladies Paris,2023-09-15,1114
-R-Ladies Paris,2023-10-18,1195
-R-Ladies Paris,2023-12-14,1218
-R-Ladies Paris,2023-12-18,1221
-R-Ladies Paris,2024-01-22,1269
-R-Ladies Paris,2024-04-09,1330
-R-Ladies Paris,2024-04-17,1340
-R-Ladies Paris,2024-04-28,1352
-R-Ladies Paris,2024-05-03,1358
-R-Ladies Paris,2024-05-19,1361
-R-Ladies Paris,2024-06-08,1361
-R-Ladies Paris,2024-06-24,1370
-R-Ladies Paris,2024-06-28,1370
-R-Ladies Paris,2024-07-17,1375
-R-Ladies Paris,2024-07-20,1377
-R-Ladies Paris,2024-07-23,1377
-R-Ladies Paris,2024-08-02,1376
-R-Ladies Paris,2024-08-06,1376
-R-Ladies Paris,2024-08-09,1377
-R-Ladies Paris,2024-08-20,1378
-R-Ladies Paris,2024-09-02,1381
-R-Ladies Paris,2024-09-07,1380
-R-Ladies Paris,2024-09-10,1381
-R-Ladies Paris,2024-09-16,1382
-R-Ladies Paris,2024-09-24,1384
-R-Ladies Paris,2024-10-02,1385
-R-Ladies Paris,2024-11-15,1418
-R-Ladies Paris,2024-11-24,1421
-R-Ladies Paris,2024-11-26,1424
-R-Ladies Paris,2024-12-07,1426
-R-Ladies Paris,2025-01-08,1438
-R-Ladies Paris,2025-01-18,1442
-R-Ladies Paris,2025-01-27,1444
-R-Ladies Paris,2025-02-04,1443
-R-Ladies Paris,2025-02-20,1442
-R-Ladies Paris,2025-02-28,1443
-R-Ladies Paris,2025-03-03,1442
-R-Ladies Paris,2025-03-09,1446
-R-Ladies Paris,2025-03-16,1445
-R-Ladies Paris,2025-04-13,1446
-R-Ladies Paris,2025-04-22,1452
-R-Ladies Paris,2025-04-27,1452
-R-Ladies Paris,2025-04-28,1451
-R-Ladies Paris,2025-05-06,1451
-R-Ladies Paris,2025-05-20,1453
-R-Ladies Paris,2025-05-25,1454
-R-Ladies Paris,2025-05-27,1454
-R-Ladies Paris,2025-06-01,1455
-R-Ladies Paris,2025-06-07,1451
-R-Ladies Paris,2025-06-08,1451
-R-Ladies Paris,2025-06-09,1451
-R-Ladies Paris,2025-06-10,1451
-R-Ladies Paris,2025-06-22,1453
-R-Ladies Paris,2025-07-01,1457
-R-Ladies Paris,2025-07-04,1457
-R-Ladies Paris,2025-07-08,1457
-R-Ladies Paris,2025-07-15,1458
-R-Ladies Paris,2025-07-27,1458
-R-Ladies Paris,2025-08-11,1460
-R-Ladies Paris,2025-08-15,1459
-R-Ladies Paris,2025-08-18,1459
-R-Ladies Paris,2025-08-21,1458
-R-Ladies Paris,2025-08-26,1458
-R-Ladies Paris,2025-08-30,1458
-R-Ladies Paris,2025-09-17,1455
-R-Ladies Paris,2025-09-21,1456
-R-Ladies Paris,2025-10-10,1456
-R-Ladies Paris,2025-10-17,1459
-R-Ladies Paris,2026-01-15,1602
-R-Ladies Paris,2026-03-17,1605
-R-Ladies Paris,2026-03-29,1602
-R-Ladies Paris,2026-04-07,1602
-R-Ladies Paris,2026-04-15,1602
-R-Ladies Paris,2026-04-22,1603
-R-Ladies Paris,2026-04-24,1601
-R-Ladies Paris,2026-04-29,1602
-R-Ladies Paris,2026-05-12,1609
-R-Ladies Rome,2023-12-14,364
-R-Ladies Rome,2023-12-18,382
-R-Ladies Rome,2024-01-22,428
-R-Ladies Rome,2024-04-09,565
-R-Ladies Rome,2024-04-17,569
-R-Ladies Rome,2024-04-28,584
-R-Ladies Rome,2024-05-03,587
-R-Ladies Rome,2024-05-19,609
-R-Ladies Rome,2024-06-08,637
-R-Ladies Rome,2024-06-24,641
-R-Ladies Rome,2024-06-28,642
-R-Ladies Rome,2024-07-17,653
-R-Ladies Rome,2024-07-20,657
-R-Ladies Rome,2024-07-23,661
-R-Ladies Rome,2024-08-02,668
-R-Ladies Rome,2024-08-06,671
-R-Ladies Rome,2024-08-09,672
-R-Ladies Rome,2024-08-20,677
-R-Ladies Rome,2024-09-02,678
-R-Ladies Rome,2024-09-07,678
-R-Ladies Rome,2024-09-10,677
-R-Ladies Rome,2024-09-16,677
-R-Ladies Rome,2024-09-24,681
-R-Ladies Rome,2024-10-02,682
-R-Ladies Rome,2024-11-15,692
-R-Ladies Rome,2024-11-24,692
-R-Ladies Rome,2024-11-26,692
-R-Ladies Rome,2024-12-07,698
-R-Ladies Rome,2025-01-08,706
-R-Ladies Rome,2025-01-18,710
-R-Ladies Rome,2025-01-27,712
-R-Ladies Rome,2025-02-04,724
-R-Ladies Rome,2025-02-20,725
-R-Ladies Rome,2025-02-28,736
-R-Ladies Rome,2025-03-03,739
-R-Ladies Rome,2025-03-09,744
-R-Ladies Rome,2025-03-16,746
-R-Ladies Rome,2025-04-13,755
-R-Ladies Rome,2025-04-22,753
-R-Ladies Rome,2025-04-27,757
-R-Ladies Rome,2025-04-28,757
-R-Ladies Rome,2025-05-06,757
-R-Ladies Rome,2025-05-20,765
-R-Ladies Rome,2025-05-25,766
-R-Ladies Rome,2025-05-27,767
-R-Ladies Rome,2025-06-01,768
-R-Ladies Rome,2025-06-07,768
-R-Ladies Rome,2025-06-08,768
-R-Ladies Rome,2025-06-09,767
-R-Ladies Rome,2025-06-10,767
-R-Ladies Rome,2025-06-22,779
-R-Ladies Rome,2025-07-01,783
-R-Ladies Rome,2025-07-04,783
-R-Ladies Rome,2025-07-08,793
-R-Ladies Rome,2025-07-15,795
-R-Ladies Rome,2025-07-27,796
-R-Ladies Rome,2025-08-11,800
-R-Ladies Rome,2025-08-15,813
-R-Ladies Rome,2025-08-18,812
-R-Ladies Rome,2025-08-21,815
-R-Ladies Rome,2025-08-26,815
-R-Ladies Rome,2025-08-30,815
-R-Ladies Rome,2025-09-17,823
-R-Ladies Rome,2025-10-10,829
-R-Ladies Rome,2025-10-17,857
-R-Ladies Rome,2026-01-15,948
-R-Ladies Rome,2026-03-17,1008
-R-Ladies Rome,2026-03-29,1015
-R-Ladies Rome,2026-04-15,1021
-R-Ladies Rome,2026-04-22,1020
-R-Ladies Rome,2026-04-24,1022
-R-Ladies Rome,2026-04-29,1027
-R-Ladies Rome,2026-05-12,1031
-R-Ladies Rome,2026-05-31,1036
-R-Ladies Rome,2026-06-05,1037
-R-Ladies Rome,2026-06-17,1040
-R-Ladies Rome,2026-06-30,1042
-R-Ladies Rome,2026-07-10,1043
-R-Ladies Rome,2026-07-11,1043
-R-Ladies Rome,2026-07-12,1044
-R-Ladies Rome,2026-07-14,1045
-R-Ladies Salzburg,2024-07-17,73
-R-Ladies Salzburg,2024-07-20,93
-R-Ladies Salzburg,2024-07-23,97
-R-Ladies Salzburg,2024-08-02,107
-R-Ladies Salzburg,2024-08-06,108
-R-Ladies Salzburg,2024-08-09,108
-R-Ladies Salzburg,2024-08-20,109
-R-Ladies Salzburg,2024-09-02,109
-R-Ladies Salzburg,2024-09-07,109
-R-Ladies Salzburg,2024-09-10,109
-R-Ladies Salzburg,2024-09-16,110
-R-Ladies Salzburg,2024-09-24,110
-R-Ladies Salzburg,2024-10-02,110
-R-Ladies Salzburg,2024-11-15,109
-R-Ladies Salzburg,2024-11-24,109
-R-Ladies Salzburg,2024-11-26,109
-R-Ladies Salzburg,2024-12-07,109
-R-Ladies Salzburg,2025-01-08,110
-R-Ladies Salzburg,2025-01-18,110
-R-Ladies Salzburg,2025-01-27,110
-R-Ladies Salzburg,2025-02-04,111
-R-Ladies Salzburg,2025-02-20,112
-R-Ladies Salzburg,2025-02-28,112
-R-Ladies Salzburg,2025-03-03,112
-R-Ladies Salzburg,2025-03-09,113
-R-Ladies Salzburg,2025-03-16,113
-R-Ladies Salzburg,2025-04-13,113
-R-Ladies Salzburg,2025-04-22,113
-R-Ladies Salzburg,2025-04-27,113
-R-Ladies Salzburg,2025-04-28,113
-R-Ladies Salzburg,2025-05-06,113
-R-Ladies Salzburg,2025-05-20,113
-R-Ladies Salzburg,2025-05-25,113
-R-Ladies Salzburg,2025-05-27,113
-R-Ladies Salzburg,2025-06-01,113
-R-Ladies Salzburg,2025-06-07,113
-R-Ladies Salzburg,2025-06-08,113
-R-Ladies Salzburg,2025-06-09,113
-R-Ladies Salzburg,2025-06-10,113
+R-Ladies Oslo,2026-07-17,37
+R-Ladies Oslo,2026-07-21,37
+R-Ladies Oslo,2026-07-24,37
+R-Ladies Oslo,2026-07-26,37
+R-Ladies Oslo,2026-07-29,37
